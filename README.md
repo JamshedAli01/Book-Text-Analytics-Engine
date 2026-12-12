@@ -1,24 +1,24 @@
 <div align="center">
 
-# Book Text Analytics Engine
+# 📚 Book Text Analytics Engine
 
-### A Data Structures & Algorithms Project-Based Learning Assignment
+### 🧠 Data Structures & Algorithms Project-Based Learning Assignment
 
 **Third Semester · Java 17 · Console Application**
 
-Explore a book's vocabulary with custom-built data structures—without relying on Java collection classes for the core analysis.
+Explore a book's vocabulary with custom-built data structures — no Java collection classes in the core analysis.
 
 </div>
 
 ---
 
-## About the project
+## 🌟 About the project
 
 This project was developed as a **third-semester DSA Project-Based Learning (PBL) assignment**. It reads a plain-text book and turns it into a small searchable corpus. The aim is to apply data-structure and algorithm concepts to a practical problem, and to make the implementation straightforward to run, inspect, and explain.
 
 The analysis uses custom dynamic arrays, a hash table, a trie, and an inverted index. The included `book.txt` dataset is *The Forty Rules of Love*. Plain-text pages are not available in the source file, so page searches use a documented convention of **40 lines per logical page**.
 
-## Features
+## ✨ Features
 
 | Feature | What it does | Main technique |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ The analysis uses custom dynamic arrays, a hash table, a trie, and an inverted i
 | Performance benchmarks | Compares selected custom-structure queries with scan-based baselines | `System.nanoTime()` |
 | Automated checks | Runs 14 built-in edge-case checks | Test option in the application |
 
-## Data structures in the implementation
+## 🧩 Data structures in the implementation
 
 - **`StrList` and `IntList`** — resizable arrays for strings and primitive integers.
 - **`WordMap`** — a hash table using separate chaining and resizing.
@@ -39,7 +39,7 @@ The analysis uses custom dynamic arrays, a hash table, a trie, and an inverted i
 
 The application code avoids Java Collection Framework types such as `ArrayList` and `HashMap` for these core structures. Standard Java APIs are still used for file input, strings, and console interaction.
 
-## Project layout
+## 📂 Project layout
 
 ```text
 .
@@ -54,13 +54,13 @@ The application code avoids Java Collection Framework types such as `ArrayList` 
 └── .vscode/              # VS Code launch and build configuration
 ```
 
-## Requirements
+## ⚙️ Requirements
 
 - **JDK 17 or later**
 - A terminal, or Visual Studio Code (optional)
 - No third-party libraries or build tools
 
-## Build and run
+## 🚀 Build and run
 
 Run these commands from the project directory:
 
@@ -74,7 +74,7 @@ java -Dfile.encoding=UTF-8 Main
 
 The application loads `book.txt` when it starts. To analyze a different text file, choose **1. Load Book Dataset** from the menu and enter its path.
 
-### Command-line modes
+### 💻 Command-line modes
 
 ```bash
 # Run the built-in checks
@@ -86,7 +86,7 @@ java -Dfile.encoding=UTF-8 Main --benchmark
 
 In Visual Studio Code, use **Run and Debug** (or press **F5**) with the included launch configuration.
 
-## Menu guide
+## 🎛️ Menu guide
 
 | Option | Action |
 | --- | --- |
@@ -99,7 +99,7 @@ In Visual Studio Code, use **Run and Debug** (or press **F5**) with the included
 | 7 | Run the built-in checks |
 | 0 | Exit |
 
-## Algorithms and complexity
+## 📊 Algorithms and complexity
 
 Let **V** be the vocabulary size, **K** the number of indexed occurrences for a queried word, **M** the number of matches returned, **P** the prefix length, **d** the maximum number of children per trie node, and **S** the number of trie nodes visited while collecting matches.
 
@@ -113,11 +113,11 @@ Let **V** be the vocabulary size, **K** the number of indexed occurrences for a 
 
 These are algorithmic estimates; actual timing depends on the dataset and runtime environment. Benchmark results are empirical and are not guarantees of speedup.
 
-## Dataset notes
+## 📖 Dataset notes
 
 The included dataset has **7,694 physical lines**. The report records **110,222 tokens**, **9,213 unique words**, and **193 logical pages** at 40 lines per page. These counts depend on the implementation's tokenization rules, including lowercasing and retaining letters, digits, internal hyphens, and apostrophes.
 
-## Learning outcomes
+## 🎓 Learning outcomes
 
 This assignment demonstrates how to:
 
