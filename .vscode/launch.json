@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "DSA PBL_2bc82073"
+        },
+        {
+            "type": "java",
+            "name": "Run Book Text Analytics Engine",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "DSA PBL",
+            "console": "integratedTerminal"
+        }
+    ]
+}
+

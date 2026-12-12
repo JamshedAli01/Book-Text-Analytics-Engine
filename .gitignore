@@ -1,0 +1,16 @@
+# Java bytecode
+*.class
+
+# Java build output
+out/
+target/
+build/
+
+# Python scratch-script artifacts
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system files
+.idea/
+.DS_Store
+Thumbs.db

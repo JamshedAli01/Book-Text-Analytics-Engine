@@ -1,0 +1,63 @@
+========================================================
+          BOOK TEXT ANALYTICS ENGINE - REPORT           
+========================================================
+
+--- 1. CORPUS SUMMARY STATISTICS ---
+Total Word Count (including duplicates) : 110,222
+Unique Vocabulary Size (distinct words) : 9,213
+Trie Stored Vocabulary Count            : 9,213
+Total Physical Lines                    : 7,694
+Logical Pages (at 40 lines/page)        : 193
+Average Word Length                     : 4.25 characters
+Longest Word                            : bismillahirrahmanirrahim (24 chars)
+Most Frequent Word                      : the (5168 occurrences)
+Vocabulary Diversity (Type-Token Ratio) : 8.36%
+
+--- 2. TOP 20 MOST FREQUENT WORDS ---
+ 1. the                  : 5,168
+ 2. to                   : 3,190
+ 3. i                    : 3,008
+ 4. and                  : 2,998
+ 5. a                    : 2,769
+ 6. of                   : 2,368
+ 7. in                   : 1,816
+ 8. was                  : 1,391
+ 9. that                 : 1,380
+10. you                  : 1,254
+11. my                   : 1,240
+12. he                   : 1,151
+13. it                   : 1,089
+14. is                   : 999
+15. me                   : 937
+16. as                   : 915
+17. her                  : 899
+18. with                 : 892
+19. his                  : 846
+20. had                  : 842
+
+--- 3. TOP 10 FREQUENT BIGRAMS ---
+ 1. in the                         : 498
+ 2. of the                         : 428
+ 3. i was                          : 218
+ 4. it was                         : 216
+ 5. to the                         : 213
+ 6. to be                          : 185
+ 7. on the                         : 177
+ 8. i had                          : 175
+ 9. as if                          : 162
+10. in a                           : 154
+
+--- 4. TOP 10 FREQUENT TRIGRAMS ---
+ 1. shams of tabriz                          : 104
+ 2. there was a                              : 46
+ 3. one of the                               : 42
+ 4. out of the                               : 33
+ 5. as if he                                 : 30
+ 6. as soon as                               : 30
+ 7. in front of                              : 30
+ 8. it was a                                 : 27
+ 9. there is no                              : 27
+10. was going to                             : 23
+
+========================================================
+Report generated successfully by TextAnalyzer.
